@@ -1,0 +1,29 @@
+# Build directories
+build*/
+*.o
+*.so
+*.a
+
+# Executables
+traditional_version
+pimpl_version
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Claude Code
+.claude/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Temporary files
+*.log
+.DS_Store
